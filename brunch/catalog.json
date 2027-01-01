@@ -1,0 +1,564 @@
+{
+  "meta": {
+    "author": "온형근",
+    "pen_name": "II나무와함께II",
+    "brunch_handle": "@namuboss",
+    "brunch_id": "@@G9a",
+    "brunch_profile_url": "https://brunch.co.kr/@namuboss",
+    "maily_url": "https://maily.so/namuwa",
+    "last_full_audit": "2027-01-01",
+    "total_profile_posts_at_audit": 366,
+    "unique_garden_sites_published": 37,
+    "notes": "한국정원문화 답사(kochla01, 30화 완결) + 06시의 경지로 읽는 한국정원문화(dal-a, 8편 연재중). 옥천 청풍정 호수원림 1편 중복 포함, 순수 대상지 37곳."
+  },
+  "works": [
+    {
+      "order": 1,
+      "title": "06시의 경지로 읽는 한국정원문화",
+      "type": "magazine",
+      "status": "ongoing",
+      "count": 8,
+      "url": "https://brunch.co.kr/magazine/dal-a",
+      "tags": ["전통조경", "시경", "한국정원답사"]
+    },
+    {
+      "order": 2,
+      "title": "05열린원림문화 향유",
+      "type": "magazine",
+      "status": "ongoing",
+      "count": 2,
+      "url": "https://brunch.co.kr/magazine/wolvek"
+    },
+    {
+      "order": 3,
+      "title": "형근 씨의 협착소설",
+      "type": "magazine",
+      "status": "ongoing",
+      "count": 13,
+      "url": "https://brunch.co.kr/magazine/tada"
+    },
+    {
+      "order": 4,
+      "title": "한국정원문화 답사",
+      "type": "brunchbook",
+      "status": "completed",
+      "count": 30,
+      "released_date": "2023-12-03",
+      "total_reading_minutes": 379,
+      "url": "https://brunch.co.kr/brunchbook/kochla01",
+      "tags": ["공감에세이", "글쓰기", "감성사진"]
+    },
+    {
+      "order": 5,
+      "title": "07나무와 나무들 나무에게 나무로",
+      "type": "magazine",
+      "status": "ongoing",
+      "count": 19,
+      "url": "https://brunch.co.kr/magazine/namudeul"
+    },
+    {
+      "order": 6,
+      "title": "01고요함에 다가서기 차연차사",
+      "type": "magazine",
+      "status": "ongoing",
+      "count": 168,
+      "url": "https://brunch.co.kr/magazine/onzen"
+    },
+    {
+      "order": 7,
+      "title": "08바로숲 통신",
+      "type": "magazine",
+      "status": "ongoing",
+      "count": 20,
+      "url": "https://brunch.co.kr/magazine/baro"
+    },
+    {
+      "order": 8,
+      "title": "03나무 감성에 물들다 조경수목",
+      "type": "magazine",
+      "status": "ongoing",
+      "count": 39,
+      "url": "https://brunch.co.kr/magazine/namu"
+    },
+    {
+      "order": 9,
+      "title": "04사찰 직관",
+      "type": "magazine",
+      "status": "ongoing",
+      "count": 22,
+      "url": "https://brunch.co.kr/magazine/buddha"
+    },
+    {
+      "order": 10,
+      "title": "09더불어 배움 함께하는 숲",
+      "type": "magazine",
+      "status": "ongoing",
+      "count": 10,
+      "url": "https://brunch.co.kr/magazine/yeosoop"
+    },
+    {
+      "order": 11,
+      "title": "02채근담 차인",
+      "type": "magazine",
+      "status": "ongoing",
+      "count": 31,
+      "url": "https://brunch.co.kr/magazine/oncha"
+    }
+  ],
+  "series": {
+    "kochla01": {
+      "title": "한국정원문화 답사",
+      "type": "brunchbook",
+      "status": "completed",
+      "url": "https://brunch.co.kr/brunchbook/kochla01",
+      "released_date": "2023-12-03",
+      "total_chapters": 30,
+      "episodes": [
+        {
+          "chapter": 1,
+          "post_id": 455,
+          "region": "광주 남구",
+          "site": "봉심정",
+          "subtitle": "광주 남구 봉심정",
+          "title": "비첩 심리와 의절한 공간의 밤새기 토론",
+          "reading_minutes": 10,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/455"
+        },
+        {
+          "chapter": 2,
+          "post_id": 456,
+          "region": "화순 이서면",
+          "site": "송석정",
+          "subtitle": "화순 이서면 송석정",
+          "title": "동복호 물결 일렁일 때 노 저어 송석정에 이르다.",
+          "reading_minutes": 8,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/456"
+        },
+        {
+          "chapter": 3,
+          "post_id": 457,
+          "region": "보령",
+          "site": "영보정",
+          "subtitle": "보령 영보정",
+          "title": "『한중명승도첩』에 소개된 동아시아 최고의 풍광",
+          "reading_minutes": 10,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/457"
+        },
+        {
+          "chapter": 4,
+          "post_id": 458,
+          "region": "함안",
+          "site": "무기연당 원림",
+          "subtitle": "함안 무기연당 원림",
+          "title": "한국정원문화의 내면과 외양의 반전 현상미~!",
+          "reading_minutes": 7,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/458"
+        },
+        {
+          "chapter": 5,
+          "post_id": 459,
+          "region": "단양",
+          "site": "도담삼봉",
+          "subtitle": "단양 도담삼봉",
+          "title": "뱃머리를 치켜드는 풍류로 기세를 알아차린다",
+          "reading_minutes": 9,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/459"
+        },
+        {
+          "chapter": 6,
+          "post_id": 460,
+          "region": "함안",
+          "site": "무진정 원림",
+          "subtitle": "함안 무진정 원림",
+          "title": "원림이라는 용어가 자연스럽게 착 달라붙는다",
+          "reading_minutes": 9,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/460"
+        },
+        {
+          "chapter": 7,
+          "post_id": 462,
+          "region": "단양",
+          "site": "사인암 명승",
+          "subtitle": "단양 사인암 명승",
+          "title": "판상절리와 수직절리가 만든 인격",
+          "reading_minutes": 13,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/462"
+        },
+        {
+          "chapter": 8,
+          "post_id": 464,
+          "region": "단양",
+          "site": "온달산성",
+          "subtitle": "단양 온달산성",
+          "title": "고구려 최고의 생동 문장인 '온달전'과 온달산성 사모정",
+          "reading_minutes": 9,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/464"
+        },
+        {
+          "chapter": 9,
+          "post_id": 465,
+          "region": "청주",
+          "site": "백석정 원림",
+          "subtitle": "청주 백석정 원림",
+          "title": "소박의 미학에 깃든 거문고 풍류",
+          "reading_minutes": 14,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/465"
+        },
+        {
+          "chapter": 10,
+          "post_id": 466,
+          "region": "단양",
+          "site": "수운정 원림",
+          "subtitle": "단양 수운정 원림",
+          "title": "운암 위에 배가 떠 있는 형세",
+          "reading_minutes": 13,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/466"
+        },
+        {
+          "chapter": 11,
+          "post_id": 467,
+          "region": "포천",
+          "site": "금수정 원림",
+          "subtitle": "포천 금수정 원림",
+          "title": "영평천에 비친 고운 달과 거문고 풍류",
+          "reading_minutes": 11,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/467"
+        },
+        {
+          "chapter": 12,
+          "post_id": 469,
+          "region": "철원",
+          "site": "고석정 산수원림",
+          "subtitle": "철원 고석정 산수원림",
+          "title": "득음한 명창의 구음을 듣는 아득함",
+          "reading_minutes": 9,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/469"
+        },
+        {
+          "chapter": 13,
+          "post_id": 470,
+          "region": "괴산",
+          "site": "암서재 산수원림",
+          "subtitle": "괴산 암서재 산수원림",
+          "title": "동아시아 산수 원림 문화의 거점 중심 공간",
+          "reading_minutes": 14,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/470"
+        },
+        {
+          "chapter": 14,
+          "post_id": 471,
+          "region": "봉화",
+          "site": "청암정 산수원림",
+          "subtitle": "봉화 청암정 산수원림",
+          "title": "사시가경의 변화와 왕버들 묵상",
+          "reading_minutes": 13,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/471"
+        },
+        {
+          "chapter": 15,
+          "post_id": 472,
+          "region": "고양",
+          "site": "일산호 황지해 정원",
+          "subtitle": "고양 일산호 황지해 정원",
+          "title": "앉기도 눕기도 하는 정자와 벤치",
+          "reading_minutes": 5,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/472"
+        },
+        {
+          "chapter": 16,
+          "post_id": 473,
+          "region": "안동",
+          "site": "만휴정 원림",
+          "subtitle": "안동 만휴정 원림",
+          "title": "청백을 보물로 여기는 외다리나무 사유",
+          "reading_minutes": 16,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/473"
+        },
+        {
+          "chapter": 17,
+          "post_id": 474,
+          "region": "안동",
+          "site": "고산정 원림",
+          "subtitle": "안동 고산정 원림",
+          "title": "작은 배가 준비되었으니 한두 달 머뭄세",
+          "reading_minutes": 12,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/474"
+        },
+        {
+          "chapter": 18,
+          "post_id": 475,
+          "region": "보은 속리산",
+          "site": "속리산 법주사",
+          "subtitle": "속리산 법주사",
+          "title": "관청의 정원에 흔히 심어 만세수로 불린 찰피나무",
+          "reading_minutes": 8,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/475"
+        },
+        {
+          "chapter": 19,
+          "post_id": 476,
+          "region": "광주",
+          "site": "만귀정 원림",
+          "subtitle": "광주 만귀정 원림",
+          "title": "들어갈 때는 취하더라도 나올 때는 깬다",
+          "reading_minutes": 13,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/476"
+        },
+        {
+          "chapter": 20,
+          "post_id": 478,
+          "region": "광주",
+          "site": "풍영정 원림",
+          "subtitle": "광주 풍영정 원림",
+          "title": "옛 시인들의 노래로 의연한 정원",
+          "reading_minutes": 10,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/478"
+        },
+        {
+          "chapter": 21,
+          "post_id": 479,
+          "region": "안동",
+          "site": "병산서원 만대루",
+          "subtitle": "안동 병산서원 만대루",
+          "title": "만대루로 읍취하는 단애취벽의 풍광",
+          "reading_minutes": 10,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/479"
+        },
+        {
+          "chapter": 22,
+          "post_id": 481,
+          "region": "옥천",
+          "site": "청풍정 호수원림",
+          "subtitle": "옥천 청풍정 호수원림",
+          "title": "상처와 연민이 홀연히 사라지는 맑은 길을 깁다",
+          "reading_minutes": 16,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/481",
+          "cross_listed_in": ["dal-a"]
+        },
+        {
+          "chapter": 23,
+          "post_id": 482,
+          "region": "예천",
+          "site": "초간정 원림",
+          "subtitle": "예천 초간정 원림",
+          "title": "학문과 수양의 장소가 한국정원의 원형",
+          "reading_minutes": 13,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/482"
+        },
+        {
+          "chapter": 24,
+          "post_id": 483,
+          "region": "영주",
+          "site": "소수서원 죽계원림",
+          "subtitle": "영주 소수서원 죽계원림",
+          "title": "천 년을 흐르는 죽계, 바위의 붉은 침묵에 물들다",
+          "reading_minutes": 20,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/483"
+        },
+        {
+          "chapter": 25,
+          "post_id": 488,
+          "region": "서울 낙산",
+          "site": "비우당 원림",
+          "subtitle": "서울 낙산 비우당 원림",
+          "title": "동원에 스민 공직자의 청렴 미학",
+          "reading_minutes": 18,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/488"
+        },
+        {
+          "chapter": 26,
+          "post_id": 491,
+          "region": "제천",
+          "site": "의림지 호반원림",
+          "subtitle": "제천 의림지 호반원림",
+          "title": "제림과 선지, 버들물굽이와 순주",
+          "reading_minutes": 13,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/491"
+        },
+        {
+          "chapter": 27,
+          "post_id": 494,
+          "region": "장흥",
+          "site": "동백정 원림",
+          "subtitle": "장흥 동백정 원림",
+          "title": "호계천 물가의 고요와 시의 향연",
+          "reading_minutes": 18,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/494"
+        },
+        {
+          "chapter": 28,
+          "post_id": 496,
+          "region": "안동",
+          "site": "도산서원 완락재",
+          "subtitle": "안동 도산서원 완락재",
+          "title": "왕래풍류와 만나는 시경의 접화군생",
+          "reading_minutes": 12,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/496"
+        },
+        {
+          "chapter": 29,
+          "post_id": 497,
+          "region": "밀양",
+          "site": "서고정사 원림",
+          "subtitle": "밀양 서고정사 원림",
+          "title": "발길과 시선을 정원 시퀀스로 설정한 원림의 풍취",
+          "reading_minutes": 25,
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/497"
+        },
+        {
+          "chapter": 30,
+          "post_id": 498,
+          "region": "파주",
+          "site": "화석정 원림",
+          "subtitle": "파주 화석정 원림",
+          "title": "무경무애의 확장과 포용의 원림 경관",
+          "reading_minutes": 21,
+          "membership": true,
+          "url": "https://brunch.co.kr/@namuboss/498"
+        }
+      ]
+    },
+    "dal-a": {
+      "title": "06시의 경지로 읽는 한국정원문화",
+      "type": "magazine",
+      "status": "ongoing",
+      "url": "https://brunch.co.kr/magazine/dal-a",
+      "tags": ["전통조경", "시경", "한국정원답사"],
+      "episodes": [
+        {
+          "order": 1,
+          "post_id": 480,
+          "region": "옥천",
+          "site": "청풍정 호수원림",
+          "subtitle": "022.옥천 청풍정 호수원림",
+          "title": "상처와 연민이 홀연히 사라지는 맑은 길을 깁다",
+          "published_date": "2025-12-28",
+          "membership": false,
+          "url": "https://brunch.co.kr/@namuboss/480",
+          "cross_listed_in": ["kochla01"]
+        },
+        {
+          "order": 2,
+          "post_id": 500,
+          "region": "구례",
+          "site": "운조루 누정",
+          "subtitle": "구례 운조루 누정",
+          "title": "누마루에서 오봉산을 바라보는 일상",
+          "published_date": "2026-03-01",
+          "membership": true,
+          "url": "https://brunch.co.kr/@namuboss/500"
+        },
+        {
+          "order": 3,
+          "post_id": 504,
+          "region": "제천",
+          "site": "옥순봉 원림",
+          "subtitle": "제천 옥순봉 원림",
+          "title": "조선 최고의 경관 학자, 진경산수 비평을 개척하다",
+          "published_date": "2026-04-28",
+          "membership": true,
+          "url": "https://brunch.co.kr/@namuboss/504"
+        },
+        {
+          "order": 4,
+          "post_id": 506,
+          "region": "경주",
+          "site": "용담정",
+          "subtitle": "경주 용담정",
+          "title": "인걸은 지령이고 사적지 조경을 다시 읽는다.",
+          "published_date": "2026-10-09",
+          "membership": true,
+          "url": "https://brunch.co.kr/@namuboss/506"
+        },
+        {
+          "order": 5,
+          "post_id": 507,
+          "region": "순창",
+          "site": "신경준의 순원",
+          "subtitle": "순창 신경준의 순원",
+          "title": "기억의 축적, 존재를 묻는 18세기 지식인의 정원",
+          "published_date": "2026-11-12",
+          "membership": true,
+          "url": "https://brunch.co.kr/@namuboss/507"
+        },
+        {
+          "order": 6,
+          "post_id": 508,
+          "region": "강릉",
+          "site": "선교장",
+          "subtitle": "강릉 선교장",
+          "title": "세한삼우 솟아오르는 인류학적 장소",
+          "published_date": "2026-11-23",
+          "membership": true,
+          "url": "https://brunch.co.kr/@namuboss/508"
+        },
+        {
+          "order": 7,
+          "post_id": 509,
+          "region": "고성",
+          "site": "청간정 임해누정",
+          "subtitle": "고성 청간정 임해누정",
+          "title": "바다를 품은 시와 그림과 소리의 정원",
+          "published_date": "2026-12-06",
+          "membership": true,
+          "url": "https://brunch.co.kr/@namuboss/509"
+        },
+        {
+          "order": 8,
+          "post_id": 510,
+          "region": "영천",
+          "site": "옥간정 원림",
+          "subtitle": "영천 옥간정 원림",
+          "title": "훈지 형제의 고요한 연대를 성찰하는 이끼 경관의 고독",
+          "published_date": "2026-12-20",
+          "membership": true,
+          "url": "https://brunch.co.kr/@namuboss/510"
+        }
+      ],
+      "planned": [
+        {
+          "order": 9,
+          "status": "draft_ready",
+          "region": "논산",
+          "site": "종학당 원림",
+          "subtitle": "논산 종학당 원림",
+          "title": "정수루 호연지기에서 비롯된 문중 교육의 조경 미학",
+          "maily_url": "https://maily.so/namuwa/posts/g0zmqyneoql",
+          "youtube_url": "https://www.youtube.com/watch?v=QGuI1HNZ9xI",
+          "repo_assets": [
+            "maily/g0zmqyneoql/jonghakdang-mountain-table.png"
+          ]
+        }
+      ]
+    }
+  }
+}
